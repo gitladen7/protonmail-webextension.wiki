@@ -9,3 +9,7 @@
 ## Peeking
 
 ## Register as mailto: protocol handler
+
+## Clear sessions button
+
+## Delete button
