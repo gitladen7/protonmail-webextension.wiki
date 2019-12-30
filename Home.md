@@ -1,4 +1,4 @@
-Welcome to the protonmail-webextension wiki!
+Welcome to the unofficial ProtonMail extension wiki!
 
 ## Index
 * 
