@@ -65,6 +65,8 @@ On Chromium based browsers at chrome://settings/handlers
 
 <img alt="mailto: preferences on chrome" src="https://i.imgur.com/luvXZdx.png" width="721"/>
 
+You can test if it works on the [mailto: test links](https://github.com/gitladen7/protonmail-webextension/wiki/mailto:-test-links).
+
 ## Clear sessions button
 If clicked the stored sessions will be deleted from the extension.
 
