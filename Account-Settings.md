@@ -55,12 +55,15 @@ On Chromium based browsers:
 
 
 If you already had a handler or you want to delete it you can do so on the browser handlers settings:
-On Firefox at :
 
-https://i.imgur.com/PwmiTWB.png
+On Firefox preferences on Applications section:
+
+<img alt="mailto: preferences on firefox" src="https://i.imgur.com/PwmiTWB.png" width="694"/>
+
 
 On Chromium based browsers at chrome://settings/handlers
 
+<img alt="mailto: preferences on chrome" src="https://i.imgur.com/luvXZdx.png" width="721"/>
 
 ## Clear sessions button
 If clicked the stored sessions will be deleted from the extension.
